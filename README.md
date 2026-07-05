@@ -4,7 +4,7 @@
 Email Me  ✉️ **vikashbalodi95@gmail.com** For Collaboration/Project or Anything Else. 
 
 -  **I’m currently learning:** Generative AI, LLMs, RAG, LangChain, Machine Learning, and FastAPI
--  **I’m looking to collaborate on:** AI, Data Science, and ML Dashboard Project
+-  **I’m looking to collaborate on:** AI, LLMs, Data Science, and ML Project
 -  **How to reach me:** vikashbalodi95@gmail.com
 
 
