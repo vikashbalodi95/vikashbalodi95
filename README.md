@@ -1,13 +1,10 @@
 # 💫 Hi 👋, I'm Vikash Balodi
-**Aspiring Data Scientist | BTech CSE | Python | Machine Learning | Data Analytics  from India**
+**Aspiring GenAI Engineer | Python Developer| Machine Learning | LLMS | AI Applications**
 
 Email Me  ✉️ **vikashbalodi95@gmail.com** For Collaboration/Project or Anything Else. 
 
--  **I’m currently working on:** Delivery Time Predictor for E-commerce order & Customer Churn Prediction System
--  **I’m currently learning:** Machine Learning, Deep Learning, and Data Analytics
--  **I’m looking to collaborate on:** AI, Data Science, and ML Dashboard Projects
--  **I’m looking for help with:** Deploying ML models & real-time data visualization
--  **Ask me about:** Data Science, Machine Learning, Python, and Streamlit
+-  **I’m currently learning:** Generative AI, LLMs, RAG, LangChain, Machine Learning, and FastAPI
+-  **I’m looking to collaborate on:** AI, Data Science, and ML Dashboard Project
 -  **How to reach me:** vikashbalodi95@gmail.com
 
 
