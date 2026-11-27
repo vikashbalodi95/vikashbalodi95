@@ -11,23 +11,17 @@
 
 <br/><br/>
 
-<a href="https://github.com/vikashbalodi95">GitHub</a>
-&nbsp; · &nbsp;
-<a href="#about">About</a>
-&nbsp; · &nbsp;
-<a href="#experience">Experience</a>
-&nbsp; · &nbsp;
-<a href="#projects">Projects</a>
-&nbsp; · &nbsp;
-<a href="#tech-stack">Tech Stack</a>
-&nbsp; · &nbsp;
-<a href="#connect">Connect</a>
+<a href="https://github.com/vikashbalodi95">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="#featured-projects">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-087E9B?style=for-the-badge"/>
+</a>
+<a href="#connect">
+<img src="https://img.shields.io/badge/OPEN_TO_AI_INTERNSHIPS-14532D?style=for-the-badge"/>
+</a>
 
 <br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-AI%20AUTOMATION-087E9B?style=flat-square"/>
-<img src="https://img.shields.io/badge/INTEREST-GENERATIVE%20AI-3730A3?style=flat-square"/>
-<img src="https://img.shields.io/badge/BACKEND-PYTHON-1D4ED8?style=flat-square"/>
 
 </div>
 
