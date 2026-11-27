@@ -183,20 +183,26 @@ A final-year capstone project exploring machine-learning-based ransomware detect
 
 </div>
 
-## Currently Building & Learning
+## 🔧 Currently Building
 
 ```text
-┌──────────────────────────────────────────────────────────┐
-│  ENGINEERING ROADMAP                                     │
-├──────────────────────────────────────────────────────────┤
-│  > LLM agents and tool calling                           │
-│  > Reliable AI-powered applications                      │
-│  > Workflow automation with n8n                          │
-│  > FastAPI backend architecture                          │
-│  > PostgreSQL and database design                        │
-│  > Testing, debugging, and production-readiness          │
-└──────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────┐
+│              ENGINEERING FOCUS             │
+├────────────────────────────────────────────┤
+│                                            │
+│  > AI Agents & Tool Calling                │
+│  > LLM-powered Applications                │
+│  > Workflow Automation with n8n            │
+│  > FastAPI & Backend Development           │
+│  > Database Design & Integration           │
+│  > Reliable AI Application Development     │
+│                                            │
+└────────────────────────────────────────────┘
 ```
+
+I believe the best way to learn engineering is to build systems, understand their internals, debug failures and continuously improve them.
+
+---
 
 ## GitHub Activity
 
