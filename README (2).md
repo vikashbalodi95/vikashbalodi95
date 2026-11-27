@@ -11,40 +11,48 @@
 
 <br/><br/>
 
-<a href="https://github.com/vikashbalodi95">GitHub</a>
-&nbsp; · &nbsp;
-<a href="#about">About</a>
+<a href="https://github.com/vikashbalodi95">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="#featured-projects">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-087E9B?style=for-the-badge"/>
+</a>
+<a href="#connect">
+<img src="https://img.shields.io/badge/OPEN_TO_AI_INTERNSHIPS-14532D?style=for-the-badge"/>
+</a>
+
+<br/><br/>
+
+<a href="#about-me">About</a>
 &nbsp; · &nbsp;
 <a href="#experience">Experience</a>
 &nbsp; · &nbsp;
-<a href="#projects">Projects</a>
+<a href="#featured-projects">Projects</a>
 &nbsp; · &nbsp;
-<a href="#tech-stack">Tech Stack</a>
+<a href="#technical-skills">Tech Stack</a>
 &nbsp; · &nbsp;
 <a href="#connect">Connect</a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-AI%20AUTOMATION-087E9B?style=flat-square"/>
-<img src="https://img.shields.io/badge/INTEREST-GENERATIVE%20AI-3730A3?style=flat-square"/>
-<img src="https://img.shields.io/badge/BACKEND-PYTHON-1D4ED8?style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=vikashbalodi95&style=flat-square&color=0E7490&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I'm a final-year Computer Science Engineering student interested in **AI Automation, Generative AI, and Backend Engineering**.
+I'm a final-year Computer Science Engineering student focused on **AI Automation, Generative AI, and Backend Engineering**.
 
-My focus is on building practical applications that combine AI capabilities with reliable backend systems. I work with Python, FastAPI, databases, and automation tools to understand how real-world software is designed, integrated, and improved.
+I enjoy building practical applications that combine AI capabilities with backend systems. My work involves integrating LLMs, developing APIs, connecting databases, and automating repetitive workflows.
 
-- Building backend applications and REST APIs.
-- Exploring LLM integrations, AI agents, and tool calling.
-- Developing workflow automation using n8n.
-- Learning to design reliable systems through implementation and debugging.
+- Developing backend applications using Python and FastAPI.
+- Exploring LLM applications, AI agents, and tool integration.
+- Building workflow automations using n8n.
+- Learning through implementation, testing, and debugging.
 
-> **My approach:** Understand the problem → Design the solution → Build → Test → Improve.
+> **Engineering mindset:** Understand the problem → Design → Build → Test → Improve.
 
 ## Experience
 
@@ -58,29 +66,29 @@ My focus is on building practical applications that combine AI capabilities with
 
 ---
 
-## Projects
+## Featured Projects
 
-### 01. ResearchPilot AI
+### 01 · ResearchPilot AI
 **LLM-Powered Research Assistant**
 
-A research-focused application built using a Python backend and an integrated large language model.
+A research-focused application built around LLM integration and a structured Python backend.
 
 - Developed a FastAPI backend with separate route and service modules.
 - Integrated the Gemini API for LLM-powered functionality.
-- Structured backend configuration and model-service logic separately.
+- Organized backend configuration and model-service logic separately.
 
 **Technologies:** Python · FastAPI · Gemini API
 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-ResearchPilot_AI-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/ResearchPilot-AI)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-ResearchPilot_AI-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/ResearchPilot-AI)
 
 ---
 
-### 02. AI Business Operation Agent
+### 02 · AI Business Operation Agent
 **AI-Powered Business Workflow Automation**
 
-A backend project exploring how AI services can support lead processing and business workflows.
+A backend project exploring AI-powered processing and business workflow automation.
 
-- Built FastAPI endpoints for agent execution and lead handling.
+- Developed FastAPI endpoints for agent execution and lead handling.
 - Integrated PostgreSQL using SQLAlchemy.
 - Implemented duplicate-email checks and idempotency-key handling.
 - Integrated Groq for LLM-powered processing.
@@ -91,7 +99,7 @@ A backend project exploring how AI services can support lead processing and busi
 
 ---
 
-### 03. WorkMate AI
+### 03 · WorkMate AI
 **Employee Productivity & Task Management Platform**
 
 A backend application focused on employee task management and productivity workflows.
@@ -107,23 +115,21 @@ A backend application focused on employee task management and productivity workf
 
 ---
 
-### 04. RansomGuard AI
+### 04 · RansomGuard AI
 **Behavioral Ransomware Detection & Risk Analysis**
 
 A final-year capstone project exploring machine-learning-based ransomware detection through behavioral indicators.
 
 - Exploring behavioral feature-based detection.
-- Designing a risk-scoring approach.
+- Developing a risk-scoring approach.
 - Exploring Logistic Regression, Random Forest, and XGBoost.
-- Investigating model explainability using TreeSHAP.
+- Investigating explainability using TreeSHAP.
 
 **Technologies:** Python · Machine Learning · XGBoost · Explainable AI
 
 <sub>Capstone project — implementation and evaluation in progress</sub>
 
 ---
-
-
 
 ## Technical Skills
 
@@ -174,17 +180,15 @@ A final-year capstone project exploring machine-learning-based ransomware detect
 
 ## Current Engineering Focus
 
-I'm currently strengthening my practical understanding of:
+Currently strengthening my practical understanding of:
 
-| Area | Focus |
-|---|---|
-| AI Engineering | LLM applications, agents, tool calling |
-| Automation | n8n workflows and API integrations |
-| Backend | FastAPI, REST APIs, application structure |
-| Databases | PostgreSQL, SQLAlchemy, data modelling |
-| Reliability | Error handling, validation, testing |
+- **AI Engineering:** LLM applications, agents, and tool calling.
+- **Automation:** n8n workflows and API integrations.
+- **Backend Development:** FastAPI, REST APIs, and application architecture.
+- **Database Engineering:** PostgreSQL, SQLAlchemy, and data modelling.
+- **Application Reliability:** Validation, error handling, and testing.
 
-I prefer building and debugging working systems over simply following tutorials. My goal is to develop the engineering skills required to contribute to real-world AI applications.
+I believe engineering skills improve through building systems, understanding their internals, debugging failures, and continuously improving implementations.
 
 ---
 
@@ -202,17 +206,10 @@ I'm interested in **AI Engineering Internships, AI Automation, and Generative AI
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<!-- Replace with your actual LinkedIn profile URL -->
-<!--
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
--->
-
 <br/><br/>
 
 **Building · Breaking · Learning · Improving**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:020617,50:38BDF8,100:020617" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:020617,50:38BDF8,100:020617"/>
 
 </div>
