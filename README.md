@@ -22,6 +22,17 @@
 </a>
 
 <br/><br/>
+<a href="#about-me">About</a>
+&nbsp; · &nbsp;
+<a href="#experience">Experience</a>
+&nbsp; · &nbsp;
+<a href="#featured-projects">Projects</a>
+&nbsp; · &nbsp;
+<a href="#technical-skills">Tech Stack</a>
+&nbsp; · &nbsp;
+<a href="#connect">Connect</a>
+
+<br/><br/>
 
 </div>
 
