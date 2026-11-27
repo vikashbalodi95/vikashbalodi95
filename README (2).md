@@ -123,34 +123,26 @@ A final-year capstone project exploring machine-learning-based ransomware detect
 
 ---
 
-## Tech Stack
 
-<div align="center">
+
+
+## Technical Skills
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,postgres" />
+Python · Java · SQL
 
 **AI & Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=for-the-badge"/>
+Generative AI · LLM Integration · Prompt Engineering · Scikit-learn · TensorFlow · Pandas · NumPy
 
 **Backend & Automation**
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres" />
-
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+FastAPI · REST APIs · PostgreSQL · SQLAlchemy · n8n · Gemini API · Groq API
 
 **Developer Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
-
-</div>
+Git · GitHub · VS Code · Jupyter Notebook
 
 ---
 
