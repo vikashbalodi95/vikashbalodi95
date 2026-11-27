@@ -226,7 +226,7 @@ I'm interested in **AI Engineering Internships, AI Automation, and GenAI opportu
     LinkedIn
   </a>
   &nbsp; · &nbsp;
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:vikashbalodi95@gmail.com">
     Email
   </a>
   &nbsp; · &nbsp;
