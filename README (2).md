@@ -125,24 +125,50 @@ A final-year capstone project exploring machine-learning-based ransomware detect
 
 
 
-
 ## Technical Skills
 
-**Programming Languages**
+<div align="center">
 
-Python · Java · SQL
+<h3>Programming Languages</h3>
 
-**AI & Machine Learning**
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
-Generative AI · LLM Integration · Prompt Engineering · Scikit-learn · TensorFlow · Pandas · NumPy
+<br/>
 
-**Backend & Automation**
+<h3>AI & Machine Learning</h3>
 
-FastAPI · REST APIs · PostgreSQL · SQLAlchemy · n8n · Gemini API · Groq API
+<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Integration-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
-**Developer Tools**
+<br/>
 
-Git · GitHub · VS Code · Jupyter Notebook
+<h3>Backend & Automation</h3>
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-00897B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge"/>
+
+<br/>
+
+<h3>Developer Tools</h3>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+
+</div>
 
 ---
 
