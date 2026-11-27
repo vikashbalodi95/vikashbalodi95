@@ -204,16 +204,21 @@ I believe the best way to learn engineering is to build systems, understand thei
 
 ---
 
-## GitHub Activity
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vikashbalodi95&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikashbalodi95&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vikashbalodi95&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" />
 
-<img width="95%" src="https://streak-stats.demolab.com?user=vikashbalodi95&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikashbalodi95&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=vikashbalodi95&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
+
+---
 
 ## Let's Connect
 
