@@ -11,14 +11,17 @@
 
 <br/><br/>
 
+<a href="mailto:vikashbalodi95@gmail.com">
+  <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="YOUR_LINKEDIN_PROFILE_URL">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 <a href="https://github.com/vikashbalodi95">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="#featured-projects">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-087E9B?style=for-the-badge"/>
-</a>
-<a href="#connect">
-<img src="https://img.shields.io/badge/OPEN_TO_AI_INTERNSHIPS-14532D?style=for-the-badge"/>
+<a href="mailto:vikashbalodi95@gmail.com">
+  <img src="https://img.shields.io/badge/OPEN_TO_AI_INTERNSHIPS-14532D?style=for-the-badge"/>
 </a>
 
 <br/><br/>
