@@ -11,10 +11,6 @@
 
 <br/><br/>
 
-<a href="https://github.com/vikashbalodi95">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=vikashbalodi95&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -36,6 +32,7 @@
 </a><a href="#connect-with-me">
 <img src="https://img.shields.io/badge/AI_INTERNSHIPS-14532D?style=for-the-badge" />
 </a>
+<img src="https://komarev.com/ghpvc/?username=vikashbalodi95&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS"/>
 
 <br/><br/>
 
