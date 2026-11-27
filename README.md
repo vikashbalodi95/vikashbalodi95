@@ -18,6 +18,53 @@
 
 </div>
 
+
+<!-- ===================== PROFILE NAVIGATION ===================== -->
+
+<div align="center">
+
+<a href="https://github.com/vikashbalodi95">
+<img src="https://img.shields.io/badge/◉_GITHUB-181717?style=for-the-badge" />
+</a><a href="https://github.com/vikashbalodi95">
+<img src="https://img.shields.io/badge/VIKASHBALODI95-111827?style=for-the-badge" />
+</a><a href="#engineering-profile">
+<img src="https://img.shields.io/badge/🚀_EXPLORE-334155?style=for-the-badge" />
+</a><a href="#selected-engineering-projects">
+<img src="https://img.shields.io/badge/PROJECTS-087E9B?style=for-the-badge" />
+</a><a href="#connect-with-me">
+<img src="https://img.shields.io/badge/OPEN_TO-374151?style=for-the-badge" />
+</a><a href="#connect-with-me">
+<img src="https://img.shields.io/badge/AI_INTERNSHIPS-14532D?style=for-the-badge" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FOCUS-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_AUTOMATION-087E9B?style=flat-square"/>
+<img src="https://img.shields.io/badge/BUILDING-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/GENAI_APPLICATIONS-3730A3?style=flat-square"/>
+<img src="https://img.shields.io/badge/BACKEND-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/PYTHON-1D4ED8?style=flat-square"/>
+
+<br/><br/><br/>
+
+<a href="#engineering-profile">About</a>
+&nbsp;·&nbsp;
+<a href="#professional-experience">Experience</a>
+&nbsp;·&nbsp;
+<a href="#selected-engineering-projects">Projects</a>
+&nbsp;·&nbsp;
+<a href="#technical-arsenal">Tech Stack</a>
+&nbsp;·&nbsp;
+<a href="#contribution-activity">GitHub Activity</a>
+&nbsp;·&nbsp;
+<a href="#connect-with-me">Connect</a>
+
+</div>
+
+---
+
+
 ---
 
 <!-- ===================== INTRODUCTION ===================== -->
