@@ -66,256 +66,164 @@
 
 
 ---
+## About Me
 
-<!-- ===================== INTRODUCTION ===================== -->
+I'm a final-year Computer Science Engineering student focused on **AI Automation, Generative AI, and backend engineering**.
 
-## 01 / Engineering Profile
+I enjoy turning practical problems into working software — from integrating LLMs into applications to building APIs, connecting databases, and automating repetitive workflows.
 
-<table>
-<tr>
-<td width="58%" valign="top">
+- Building with Python, FastAPI, PostgreSQL, and automation tools.
+- Exploring LLM applications, agentic workflows, and tool integration.
+- Interested in reliable backend systems, API design, and practical AI engineering.
+- Prefer understanding, testing, and improving systems over simply assembling tutorials.
 
-### Who I Am
+> **Engineering mindset:** Understand the problem → Design the workflow → Build → Test → Improve.
 
-I'm **Vikash Balodi**, a final-year Computer Science Engineering student focused on AI engineering, backend development and intelligent automation.
+## Experience
 
-My work revolves around building practical applications that combine LLM capabilities, APIs, databases and workflow automation.
+### AI / LLM Post-Training Intern — Ethara AI
+<sub>February 2026 – May 2026</sub>
 
-I am particularly interested in understanding how AI systems work beyond simple API calls — including orchestration, tool usage, reliability and evaluation.
+- Evaluated **500+ LLM prompt-response pairs** for quality, relevance, accuracy, and instruction adherence.
+- Identified hallucinations and challenging model-response cases during evaluation.
+- Supported feedback-loop and pairwise preference-data preparation.
+- Compared outputs across models to support evaluation and fine-tuning datasets.
 
-</td>
-<td width="42%" valign="top">
+## Featured Projects
 
-### Current Focus
+### 01 · ResearchPilot AI
+**LLM-powered research assistant**
 
-- Agentic AI & LLM applications
-- AI workflow automation
-- Backend engineering with FastAPI
-- RAG and intelligent retrieval
-- Reliable API and database design
-- LLM evaluation and quality
+A research-focused application built around an LLM integration and a structured Python backend.
 
-</td>
-</tr>
-</table>
+- FastAPI backend with separated routes and service configuration.
+- Gemini API integration.
+- Backend organization designed to keep API handling and model-service logic separate.
 
----
+**Tech:** Python · FastAPI · Gemini API
 
-<!-- ===================== EXPERIENCE ===================== -->
-
-## 02 / Professional Experience
-
-### AI / LLM Post-Training Intern
-**Ethara AI · Gurgaon, India**
-
-`February 2026 — May 2026`
-
-| Area | Work |
-|---|---|
-| LLM Evaluation | Evaluated 500+ prompt-response pairs |
-| Quality Analysis | Reviewed relevance, accuracy and instruction adherence |
-| Error Analysis | Identified hallucinations and challenging model outputs |
-| Preference Data | Supported pairwise preference-data preparation |
-| Model Comparison | Compared outputs across multiple models |
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-ResearchPilot_AI-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/ResearchPilot-AI)
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
+### 02 · AI Business Operation Agent
+**Business workflow and lead automation**
 
-## 03 / Selected Engineering Projects
+A backend project exploring how AI services and APIs can support business operations and lead-processing workflows.
 
-Projects focused on AI applications, automation and backend engineering.
+- FastAPI endpoints for agent execution and lead handling.
+- PostgreSQL-backed data handling.
+- Duplicate-email checks and idempotency-key handling.
+- Groq integration for LLM-powered processing.
 
-<details open>
-<summary><strong>01 — ResearchPilot AI | AI Research Assistant</strong></summary>
+**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Groq
 
-<br/>
-
-**An LLM-powered research application with a structured FastAPI backend.**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-
-**Engineering highlights**
-- Developed backend APIs using FastAPI.
-- Integrated Google's Gemini API.
-- Organized application logic into routes, configuration and service layers.
-
-[Explore Repository →](https://github.com/vikashbalodi95/ResearchPilot-AI)
-
-</details>
-
-<details>
-<summary><strong>02 — AI Business Operation Agent | Workflow Automation</strong></summary>
-
-<br/>
-
-**A backend-oriented AI application for business workflow execution and lead management.**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq_API-F55036?style=flat-square"/>
-
-**Engineering highlights**
-- Built agent execution and lead management endpoints.
-- Integrated an LLM using Groq.
-- Implemented duplicate-email checks and idempotency handling.
-- Used PostgreSQL and SQLAlchemy for persistence.
-
-[Explore GitHub Repositories →](https://github.com/vikashbalodi95?tab=repositories)
-
-</details>
-
-<details>
-<summary><strong>03 — WorkMate AI | Employee Productivity Platform</strong></summary>
-
-<br/>
-
-**A task-management platform designed around employee productivity workflows.**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-
-**Current engineering work**
-- Structured backend architecture.
-- PostgreSQL connectivity and SQLAlchemy integration.
-- Task-management API development.
-
-**Status:** In Development
-
-</details>
-
-<details>
-<summary><strong>04 — RansomGuard AI | Behavioral Ransomware Detection</strong></summary>
-
-<br/>
-
-**A final-year capstone focused on behavioral ransomware detection and explainable risk analysis.**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-189F72?style=flat-square"/>
-
-**Technical direction**
-- Behavioral indicator analysis.
-- Machine learning-based risk scoring.
-- Logistic Regression, Random Forest and XGBoost.
-- TreeSHAP-based explainability.
-
-**Status:** In Development
-
-</details>
+<sub>Status: In development</sub>
 
 ---
 
-<!-- ===================== TECH STACK ===================== -->
+### 03 · WorkMate AI
+**Employee Productivity & Task Management Platform**
 
-## 04 / Technical Arsenal
+A backend application focused on employee task management and productivity workflows.
+
+- FastAPI application structure with dedicated route modules.
+- PostgreSQL database integration.
+- SQLAlchemy ORM and environment-based configuration.
+- Task API development.
+
+**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy
+
+<sub>Status: In development</sub>
+
+---
+
+### 04 · RansomGuard AI
+**Behavioral Ransomware Detection & Risk Analysis**
+
+A final-year capstone project exploring machine-learning-based ransomware detection using behavioral indicators.
+
+- Behavioral feature-based detection approach.
+- Risk-scoring concept.
+- Machine-learning model exploration, including Logistic Regression, Random Forest, and XGBoost.
+- Explainability exploration using TreeSHAP.
+
+**Tech:** Python · Machine Learning · XGBoost · Explainable AI
+
+<sub>Status: Capstone project — implementation and evaluation in progress</sub>
+
+## Tech Stack
 
 <div align="center">
 
-### Programming Languages
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java&theme=dark" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Backend & Databases
+**AI & Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql&theme=dark" />
+![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### AI / Machine Learning
+**Backend & Automation**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" />
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-### Development Tools
+**Developer Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 </div>
 
-**Additional technologies**
+## Currently Building & Learning
 
-`SQLAlchemy` · `Pandas` · `NumPy` · `n8n` · `Gemini API` · `Groq API` · `REST APIs` · `LLM Evaluation` · `Prompt Engineering` · `OOP` · `DBMS`
+```text
+┌──────────────────────────────────────────────────────────┐
+│  ENGINEERING ROADMAP                                     │
+├──────────────────────────────────────────────────────────┤
+│  > LLM agents and tool calling                           │
+│  > Reliable AI-powered applications                      │
+│  > Workflow automation with n8n                          │
+│  > FastAPI backend architecture                          │
+│  > PostgreSQL and database design                        │
+│  > Testing, debugging, and production-readiness          │
+└──────────────────────────────────────────────────────────┘
+```
 
----
-
-<!-- ===================== GITHUB ANALYTICS ===================== -->
-
-## 05 / GitHub Analytics
+## GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vikashbalodi95&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vikashbalodi95&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikashbalodi95&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikashbalodi95&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9"/>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=vikashbalodi95&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=vikashbalodi95&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 
 </div>
 
----
+## Let's Connect
 
-<!-- ===================== ACTIVITY ===================== -->
-
-## 06 / Contribution Activity
+I'm interested in **AI Engineering Internships, AI Automation, and GenAI opportunities** where I can contribute to real products, learn from engineering teams, and build useful systems.
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vikashbalodi95&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
-
-</div>
-
----
-
-<!-- ===================== LEARNING ===================== -->
-
-## 07 / Currently Exploring
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**AI Engineering**
-- Agentic AI
-- LLM tool calling
-- Retrieval-Augmented Generation
-- LLM evaluation
-
-</td>
-<td width="50%" valign="top">
-
-**Software Engineering**
-- Backend architecture
-- API reliability
-- Database design
-- Automation workflows
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ===================== CONNECT ===================== -->
-
-## 08 / Connect With Me
-
-<div align="center">
-
-Interested in AI engineering, GenAI applications and automation-focused opportunities.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vikashbalodi95)
 
 <br/>
 
-<a href="https://github.com/vikashbalodi95">
-<img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github"/>
-</a>
+**Building · Breaking · Learning · Improving**
 
-<br/><br/>
-
-<sub>Designed and maintained by Vikash Balodi · 2026</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:020617,50:38BDF8,100:020617" />
 
 </div>
