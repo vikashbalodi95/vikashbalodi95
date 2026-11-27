@@ -1,5 +1,5 @@
 
-<!-- ===================== ANIMATED HEADER ===================== -->
+<!-- ===================== HEADER ===================== -->
 
 <div align="center">
 
@@ -7,74 +7,44 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+AI-powered+applications;Engineering+intelligent+automation+workflows;Exploring+LLMs%2C+Agents+%26+Backend+Systems;Turning+ideas+into+working+software" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+AI-powered+applications;Engineering+intelligent+automation+workflows;Exploring+LLMs%2C+Agents+%26+Backend+Systems;Turning+ideas+into+working+software" alt="Typing introduction" />
 
 <br/><br/>
 
-
-</div>
-
-
-<!-- ===================== PROFILE NAVIGATION ===================== -->
-
-<div align="center">
-
-<a href="https://github.com/vikashbalodi95">
-<img src="https://img.shields.io/badge/◉_GITHUB-181717?style=for-the-badge" />
-</a><a href="https://github.com/vikashbalodi95">
-<img src="https://img.shields.io/badge/VIKASHBALODI95-111827?style=for-the-badge" />
-</a><a href="#engineering-profile">
-<img src="https://img.shields.io/badge/🚀_EXPLORE-334155?style=for-the-badge" />
-</a><a href="#selected-engineering-projects">
-<img src="https://img.shields.io/badge/PROJECTS-087E9B?style=for-the-badge" />
-</a><a href="#connect-with-me">
-<img src="https://img.shields.io/badge/OPEN_TO-374151?style=for-the-badge" />
-</a><a href="#connect-with-me">
-<img src="https://img.shields.io/badge/AI_INTERNSHIPS-14532D?style=for-the-badge" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=vikashbalodi95&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS"/>
+<a href="https://github.com/vikashbalodi95">GitHub</a>
+&nbsp; · &nbsp;
+<a href="#about">About</a>
+&nbsp; · &nbsp;
+<a href="#experience">Experience</a>
+&nbsp; · &nbsp;
+<a href="#projects">Projects</a>
+&nbsp; · &nbsp;
+<a href="#tech-stack">Tech Stack</a>
+&nbsp; · &nbsp;
+<a href="#connect">Connect</a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-555555?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_AUTOMATION-087E9B?style=flat-square"/>
-<img src="https://img.shields.io/badge/BUILDING-555555?style=flat-square"/>
-<img src="https://img.shields.io/badge/GENAI_APPLICATIONS-3730A3?style=flat-square"/>
-<img src="https://img.shields.io/badge/BACKEND-555555?style=flat-square"/>
-<img src="https://img.shields.io/badge/PYTHON-1D4ED8?style=flat-square"/>
-
-<br/><br/><br/>
-
-<a href="#engineering-profile">About</a>
-&nbsp;·&nbsp;
-<a href="#professional-experience">Experience</a>
-&nbsp;·&nbsp;
-<a href="#selected-engineering-projects">Projects</a>
-&nbsp;·&nbsp;
-<a href="#technical-arsenal">Tech Stack</a>
-&nbsp;·&nbsp;
-<a href="#contribution-activity">GitHub Activity</a>
-&nbsp;·&nbsp;
-<a href="#connect-with-me">Connect</a>
+<img src="https://img.shields.io/badge/FOCUS-AI%20AUTOMATION-087E9B?style=flat-square"/>
+<img src="https://img.shields.io/badge/INTEREST-GENERATIVE%20AI-3730A3?style=flat-square"/>
+<img src="https://img.shields.io/badge/BACKEND-PYTHON-1D4ED8?style=flat-square"/>
 
 </div>
 
 ---
 
+## About
 
----
-## About Me
+I'm a final-year Computer Science Engineering student interested in **AI Automation, Generative AI, and Backend Engineering**.
 
-I'm a final-year Computer Science Engineering student focused on **AI Automation, Generative AI, and backend engineering**.
+My focus is on building practical applications that combine AI capabilities with reliable backend systems. I work with Python, FastAPI, databases, and automation tools to understand how real-world software is designed, integrated, and improved.
 
-I enjoy turning practical problems into working software — from integrating LLMs into applications to building APIs, connecting databases, and automating repetitive workflows.
+- Building backend applications and REST APIs.
+- Exploring LLM integrations, AI agents, and tool calling.
+- Developing workflow automation using n8n.
+- Learning to design reliable systems through implementation and debugging.
 
-- Building with Python, FastAPI, PostgreSQL, and automation tools.
-- Exploring LLM applications, agentic workflows, and tool integration.
-- Interested in reliable backend systems, API design, and practical AI engineering.
-- Prefer understanding, testing, and improving systems over simply assembling tutorials.
-
-> **Engineering mindset:** Understand the problem → Design the workflow → Build → Test → Improve.
+> **My approach:** Understand the problem → Design the solution → Build → Test → Improve.
 
 ## Experience
 
@@ -86,167 +56,163 @@ I enjoy turning practical problems into working software — from integrating LL
 - Supported feedback-loop and pairwise preference-data preparation.
 - Compared outputs across models to support evaluation and fine-tuning datasets.
 
-## Featured Projects
+---
 
-### 01 · ResearchPilot AI
-**LLM-powered research assistant**
+## Projects
 
-A research-focused application built around an LLM integration and a structured Python backend.
+### 01. ResearchPilot AI
+**LLM-Powered Research Assistant**
 
-- FastAPI backend with separated routes and service configuration.
-- Gemini API integration.
-- Backend organization designed to keep API handling and model-service logic separate.
+A research-focused application built using a Python backend and an integrated large language model.
 
-**Tech:** Python · FastAPI · Gemini API
+- Developed a FastAPI backend with separate route and service modules.
+- Integrated the Gemini API for LLM-powered functionality.
+- Structured backend configuration and model-service logic separately.
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-ResearchPilot_AI-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/ResearchPilot-AI)
+**Technologies:** Python · FastAPI · Gemini API
+
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-ResearchPilot_AI-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/ResearchPilot-AI)
 
 ---
 
-### 02 · AI Business Operation Agent
-**Business workflow and lead automation**
+### 02. AI Business Operation Agent
+**AI-Powered Business Workflow Automation**
 
-A backend project exploring how AI services and APIs can support business operations and lead-processing workflows.
+A backend project exploring how AI services can support lead processing and business workflows.
 
-- FastAPI endpoints for agent execution and lead handling.
-- PostgreSQL-backed data handling.
-- Duplicate-email checks and idempotency-key handling.
-- Groq integration for LLM-powered processing.
+- Built FastAPI endpoints for agent execution and lead handling.
+- Integrated PostgreSQL using SQLAlchemy.
+- Implemented duplicate-email checks and idempotency-key handling.
+- Integrated Groq for LLM-powered processing.
 
-**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Groq
+**Technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy · Groq
 
-<sub>Status: In development</sub>
+<sub>Currently in development</sub>
 
 ---
 
-### 03 · WorkMate AI
+### 03. WorkMate AI
 **Employee Productivity & Task Management Platform**
 
 A backend application focused on employee task management and productivity workflows.
 
-- FastAPI application structure with dedicated route modules.
-- PostgreSQL database integration.
-- SQLAlchemy ORM and environment-based configuration.
-- Task API development.
+- Structured the application using dedicated FastAPI route modules.
+- Integrated PostgreSQL for data persistence.
+- Configured SQLAlchemy ORM and environment-based database settings.
+- Developing task-related API functionality.
 
-**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy
+**Technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy
 
-<sub>Status: In development</sub>
+<sub>Currently in development</sub>
 
 ---
 
-### 04 · RansomGuard AI
+### 04. RansomGuard AI
 **Behavioral Ransomware Detection & Risk Analysis**
 
-A final-year capstone project exploring machine-learning-based ransomware detection using behavioral indicators.
+A final-year capstone project exploring machine-learning-based ransomware detection through behavioral indicators.
 
-- Behavioral feature-based detection approach.
-- Risk-scoring concept.
-- Machine-learning model exploration, including Logistic Regression, Random Forest, and XGBoost.
-- Explainability exploration using TreeSHAP.
+- Exploring behavioral feature-based detection.
+- Designing a risk-scoring approach.
+- Exploring Logistic Regression, Random Forest, and XGBoost.
+- Investigating model explainability using TreeSHAP.
 
-**Tech:** Python · Machine Learning · XGBoost · Explainable AI
+**Technologies:** Python · Machine Learning · XGBoost · Explainable AI
 
-<sub>Status: Capstone project — implementation and evaluation in progress</sub>
-
-## Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**AI & Machine Learning**
-
-![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Backend & Automation**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-
-**Developer Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-</div>
-
-## 🔧 Currently Building
-
-```text
-┌────────────────────────────────────────────┐
-│              ENGINEERING FOCUS             │
-├────────────────────────────────────────────┤
-│                                            │
-│  > AI Agents & Tool Calling                │
-│  > LLM-powered Applications                │
-│  > Workflow Automation with n8n            │
-│  > FastAPI & Backend Development           │
-│  > Database Design & Integration           │
-│  > Reliable AI Application Development     │
-│                                            │
-└────────────────────────────────────────────┘
-```
-
-I believe the best way to learn engineering is to build systems, understand their internals, debug failures and continuously improve them.
+<sub>Capstone project — implementation and evaluation in progress</sub>
 
 ---
 
----
 
-## 📊 GitHub Activity
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vikashbalodi95&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikashbalodi95&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=vikashbalodi95&theme=tokyonight&hide_border=true&background=0D1117" />
-
-</div>
-
----
-
-## Let's Connect
-
-I'm interested in **AI Engineering Internships, AI Automation, and GenAI opportunities** where I can contribute to real products, learn from engineering teams, and build useful systems.
+## Technical Skills
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vikashbalodi95)
+<h3>Programming Languages</h3>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
 <br/>
 
+<h3>AI & Machine Learning</h3>
+
+<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Integration-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+
+<br/>
+
+<h3>Backend & Automation</h3>
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-00897B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge"/>
+
+<br/>
+
+<h3>Developer Tools</h3>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+
+</div>
+
+---
+
+## Current Engineering Focus
+
+I'm currently strengthening my practical understanding of:
+
+| Area | Focus |
+|---|---|
+| AI Engineering | LLM applications, agents, tool calling |
+| Automation | n8n workflows and API integrations |
+| Backend | FastAPI, REST APIs, application structure |
+| Databases | PostgreSQL, SQLAlchemy, data modelling |
+| Reliability | Error handling, validation, testing |
+
+I prefer building and debugging working systems over simply following tutorials. My goal is to develop the engineering skills required to contribute to real-world AI applications.
+
+---
+
+## Connect
+
+I'm interested in **AI Engineering Internships, AI Automation, and Generative AI opportunities** where I can contribute to real products and grow through practical engineering work.
+
+<div align="center">
+
+<a href="https://github.com/vikashbalodi95">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:vikashbalodi95@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<!-- Replace with your actual LinkedIn profile URL -->
+<!--
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+-->
+
+<br/><br/>
+
 **Building · Breaking · Learning · Improving**
 
-
- <a href="https://www.linkedin.com/" target="_blank">
-    LinkedIn
-  </a>
-  &nbsp; · &nbsp;
-  <a href="mailto:vikashbalodi95@gmail.com">
-    Email
-  </a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/vikashbalodi95">
-    GitHub
-  </a>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:020617,50:38BDF8,100:020617" />
-
- 
 
 </div>
