@@ -221,6 +221,21 @@ I'm interested in **AI Engineering Internships, AI Automation, and GenAI opportu
 
 **Building · Breaking · Learning · Improving**
 
+
+ <a href="https://www.linkedin.com/" target="_blank">
+    LinkedIn
+  </a>
+  &nbsp; · &nbsp;
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    Email
+  </a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/vikashbalodi95">
+    GitHub
+  </a>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:020617,50:38BDF8,100:020617" />
+
+ 
 
 </div>
