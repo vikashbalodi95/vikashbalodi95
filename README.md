@@ -59,10 +59,13 @@ My focus is on building practical applications that combine AI capabilities with
 ### AI / LLM Post-Training Intern — Ethara AI
 <sub>February 2026 – May 2026</sub>
 
-- Evaluated **500+ LLM prompt-response pairs** for quality, relevance, accuracy, and instruction adherence.
-- Identified hallucinations and challenging model-response cases during evaluation.
-- Supported feedback-loop and pairwise preference-data preparation.
-- Compared outputs across models to support evaluation and fine-tuning datasets.
+- Worked on Generalist AI and Data projects with a focus on Large Language Model (LLM) post-training workflows.
+- Contributed to LLM evaluation workflows focused on assessing model response quality and consistency.
+- Worked with AI data processes while following structured quality guidelines and evaluation standards.
+- Focused on maintaining data quality, task accuracy, and consistency across AI-related workflows.
+- Incorporated structured feedback from Quality Leads to improve work quality and meet project requirements.
+
+Core Areas: Generative AI | Large Language Models (LLMs) | LLM Post-Training | LLM Evaluation | AI Data Processing | Data Quality Assessment
 
 ---
 
