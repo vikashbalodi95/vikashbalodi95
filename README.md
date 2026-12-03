@@ -97,7 +97,9 @@ An e-commerce automation platform built using n8n, integrating AI-powered custom
 - Designed automated workflows for abandoned cart recovery, inventory monitoring, and error notifications.
 
 **Technologies:**  n8n · PostgreSQL · Docker · WooCommerce REST API · LLM API 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-CommerceFlow AI_AI-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/ResearchPilot-AI)
+
+
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-CommerceFlow_AI-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/CommerceFlow-AI)
 
 ---
 
@@ -112,7 +114,8 @@ A backend project exploring how AI services can support lead processing and busi
 - Integrated Groq for LLM-powered processing.
 
 **Technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy · Groq
----
+
+--- 
 
 ### 04. RansomGuard AI
 **Behavioral Ransomware Detection & Risk Analysis**
