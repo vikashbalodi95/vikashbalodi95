@@ -103,19 +103,19 @@ An e-commerce automation platform built using n8n, integrating AI-powered custom
 
 ---
 
-### 03. AI Business Operation Agent
-**AI-Powered Business Workflow Automation**
+### 03. PredictIQ
+**AI-Powered Predictive Maintenance Platform**
 
-A backend project exploring how AI services can support lead processing and business workflows.
+A machine-learning-based predictive maintenance application designed to predict CNC machine failures, monitor equipment health, and generate explainable maintenance insights using sensor data.
 
-- Built FastAPI endpoints for agent execution and lead handling.
-- Integrated PostgreSQL using SQLAlchemy.
-- Implemented duplicate-email checks and idempotency-key handling.
-- Integrated Groq for LLM-powered processing.
+- Built a predictive modeling pipeline using Logistic Regression, Random Forest, and XGBoost on the AI4I 2020 dataset.
+- Developed FastAPI endpoints for sensor data ingestion, failure prediction, and machine health monitoring.
+- Implemented Remaining Useful Life (RUL) estimation and SHAP-based model explainability.
+- Integrated interactive Streamlit dashboards, automated maintenance alerts, and Docker-based deployment.
 
-**Technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy · Groq
+**Technologies:** Python · FastAPI · Streamlit · Scikit-learn · XGBoost · SHAP · PostgreSQL · Docker
 
-<sub> currently in development <sub>
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-PredictIQ-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/CommerceFlow-AI)
 
 --- 
 
