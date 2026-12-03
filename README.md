@@ -115,7 +115,7 @@ A machine-learning-based predictive maintenance application designed to predict 
 
 **Technologies:** Python · FastAPI · Streamlit · Scikit-learn · XGBoost · SHAP · PostgreSQL · Docker
 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-PredictIQ-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/CommerceFlow-AI)
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-PredictIQ-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/PredictIQ-Intelligent-Predictive-Maintenance-Platform)
 
 --- 
 
