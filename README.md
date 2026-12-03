@@ -86,9 +86,18 @@ A research-focused application built using a Python backend and an integrated la
 
 ---
 
+### 02. CommerceFlow AI
+**AI-Powered E-commerce Automation System**
 
+An e-commerce automation platform built using n8n, integrating AI-powered customer support with automated store operations and order management.
 
-<sub>Currently in development</sub>
+- Developed automated n8n workflows for customer support and order management.
+- Integrated LLM-based message classification for handling customer queries.
+- Implemented WooCommerce API integration for accessing store and order data.
+- Designed automated workflows for abandoned cart recovery, inventory monitoring, and error notifications.
+
+**Technologies:**  n8n · PostgreSQL · Docker · WooCommerce REST API · LLM API 
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-CommerceFlow AI_AI-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/ResearchPilot-AI)
 
 ---
 
