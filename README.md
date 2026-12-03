@@ -130,7 +130,8 @@ A final-year capstone project exploring machine-learning-based ransomware detect
 
 **Technologies:** Python · Machine Learning · XGBoost · Explainable AI
 
-<sub>Capstone project — implementation and evaluation in progress</sub>
+[![Repository](https://img.shields.io/badge/VIEW_PROJECT-RansomGuard_AI-0EA5E9?style=for-the-badge&logo=github)](https://github.com/vikashbalodi95/ResearchPilot-AI)
+
 
 ---
 
