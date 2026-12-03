@@ -115,7 +115,8 @@ A backend project exploring how AI services can support lead processing and busi
 
 **Technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy · Groq
 
-<sub> Currently in development </sub>
+<sub> currently in development <sub>
+
 --- 
 
 ### 04. RansomGuard AI
