@@ -86,7 +86,13 @@ A research-focused application built using a Python backend and an integrated la
 
 ---
 
-### 02. AI Business Operation Agent
+
+
+<sub>Currently in development</sub>
+
+---
+
+### 03. AI Business Operation Agent
 **AI-Powered Business Workflow Automation**
 
 A backend project exploring how AI services can support lead processing and business workflows.
@@ -97,25 +103,6 @@ A backend project exploring how AI services can support lead processing and busi
 - Integrated Groq for LLM-powered processing.
 
 **Technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy · Groq
-
-<sub>Currently in development</sub>
-
----
-
-### 03. WorkMate AI
-**Employee Productivity & Task Management Platform**
-
-A backend application focused on employee task management and productivity workflows.
-
-- Structured the application using dedicated FastAPI route modules.
-- Integrated PostgreSQL for data persistence.
-- Configured SQLAlchemy ORM and environment-based database settings.
-- Developing task-related API functionality.
-
-**Technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy
-
-<sub>Currently in development</sub>
-
 ---
 
 ### 04. RansomGuard AI
